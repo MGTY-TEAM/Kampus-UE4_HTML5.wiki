@@ -23,7 +23,7 @@
 
 Сode()
 {
-	UHTTPRequestsLib::AIMyLogicGetRequest([=](const FString& Response)
+	UHTTPRequestsLib::AIMyLogicGetRequest([=](const FString& Response, const FString& URL)
 	{
             // Обработка Результатов 
 	}, "/start");
