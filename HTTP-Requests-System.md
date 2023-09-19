@@ -24,8 +24,8 @@
 
 Сode()
 {
-	UHTTPRequestsLib::AIMyLogicGetRequest([=](const FString& Response, const FString& URL)
+	UHTTPRequestsLib::AIMyLogicGetRequest([=](const FString& Response)
 	{
             // Обработка Результатов 
-	}, "/start");
+	}, "/start", "https://bot.jaicp.com/chatapi/WeapHmVI:3be9dbbc1eb926dd43ec452b0d54f3ebda7ff9de?clientId=test");
 }
